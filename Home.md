@@ -1,7 +1,7 @@
 Morgan's Tech Journal: 
 
 Class Journals:
-
+Journal entry 1: https://github.com/Mrees213/Mrees-s-ethicnal-hacking-tech-Journal/wiki/Week-1-Journal-entry
 
 General topics: 
 Week 1 (Passive Reconnaissance)
