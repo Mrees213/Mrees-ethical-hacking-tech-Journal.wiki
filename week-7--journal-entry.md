@@ -16,29 +16,6 @@ During this authorized lab I enumerated the Pippin MediaWiki instance, located e
 
 ---
 
-## 2 — Evidence index (files included with submission)
-
-(Replace names/timestamps with your actual files.)
-
-* `00_desktop_ready.png` — Desktop + terminal ready (timestamped).
-* `01_ping_10-0-5-25.png` — Basic connectivity evidence (ping).
-* `02_nmap_overview.png` — nmap service detection output showing open ports and service versions.
-* `03_curl_headers.png` — HTTP headers for `http://10.0.5.25`.
-* `04_browser_homepage.png` — Browser screenshot of homepage `/`.
-* `05_upload_index.png` — Directory index of `/upload/` showing files `simple-backdoor.php`, `webshell.php`, `webshellv2.php`.
-* `06_upload_attempt_response.png` — `curl` POST response (showing 301 redirect to `/upload/` and subsequent GET).
-* `07_uploaded_file_verification.png` — Evidence used for Deliverable 4 (upload confirmation / downloaded test file) – redacted if needed.
-* `08_LocalSettings_redacted.png` — Redacted screenshot of `LocalSettings.php` showing `$wgDBserver`, `$wgDBname`, `$wgDBuser` (password redacted).
-* `09_LocalSettings_unredacted_instructor_only.png` — Unredacted (instructor-only appendix).
-* `10_etc_passwd_output.png` — Terminal screenshot showing `cat /etc/passwd` output from the host (evidence of file read). **Redacted in public copy where required.**
-* `11_user_flag_session.png` — SSH session showing `cat user-flag.txt` (Deliverable 7 evidence).
-* `12_db_schema_user.png` — TA-provided schema of the `user` table (column names/types).
-* `13_db_sample_users_redacted.png` — TA-provided sample rows (redacted) showing `user_name` and `user_password` columns.
-* `14_hash_inference.png` — Decoded example of a `pw_hex` value showing PBKDF2-SHA512 parameters (public copy redacts salts/digests).
-* `15_crack_init_placeholder.png` — Placeholder for cracking init screenshot (instructor-only or supervised run).
-* `EVIDENCE_INDEX.txt` — Plain-text index mapping files to deliverables (timestamps included).
-
-> **Note:** unredacted artifacts (e.g., full LocalSettings, full sample rows, cracking outputs, cracked plaintext) are included in an *instructor-only appendix* or available on request per course policy.
 
 ---
 
@@ -128,7 +105,6 @@ During this authorized lab I enumerated the Pippin MediaWiki instance, located e
 3. **Use of high-privilege DB account by app** — the app uses the DB `root` account instead of a least-privilege application user.
 4. **Insecure operational hygiene** — presence of example webshells/backdoor files indicates weak environment control.
 
-### Concrete remediation (copy/paste into report)
 
 * Move all secrets out of webroot; store them in environment variables or a secrets manager. Restrict `LocalSettings.php` to appropriate file ownership and permissions (e.g., `chmod 640`, owned by root/www-data). Rotate any exposed keys/passwords.
 * Disable directory listing for upload directories; place uploads outside the executable webroot and ensure uploaded files are not served as executable code. Serve user-uploaded content via a proxy that enforces content types, or sanitize/convert images on upload.
@@ -146,17 +122,4 @@ During this authorized lab I enumerated the Pippin MediaWiki instance, located e
 * **Security takeaway:** Even with strong password hashing (PBKDF2), poor secrets management (storing DB root password) and insecure upload handling can make compromise significantly easier. Defense-in-depth is necessary.
 
 ---
-
-## 8 — Appendix (instructor-only)
-
-* Unredacted `LocalSettings.php` (path: `/var/www/.../LocalSettings.php`) — `LocalSettings_unredacted.png`.
-* Unredacted `user` table sample rows (full hashes, salts) — `db_sample_users_unredacted.txt`.
-* Full cracking results / plaintext passwords (if cracking is performed) — `crack_success_full.txt`.
-* Session transcript (`lab71_session.txt`) showing all commands executed during authorized sessions.
-
-> **Access procedure:** Instructor/TA may request the archive `lab71_unredacted_archive.zip` containing the above artifacts. Public submission redacts these items.
-
----
-
-## 9 — Action items for instructor / TA (if you need them to run supervised steps)
 
