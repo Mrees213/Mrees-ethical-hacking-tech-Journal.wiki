@@ -7,6 +7,8 @@
 **Student:** *Your Name*
 **Course / Section:** SEC-335 / SYS-350 (as applicable)
 **Date:** 2025-11-03
+<img width="722" height="419" alt="Screenshot 2025-11-03 183614 (1)" src="https://github.com/user-attachments/assets/b8c90b46-d8ae-4c40-b24c-d1be8f0c6294" />
+
 
 ---
 
@@ -176,12 +178,19 @@ Include the screenshots you produced. Filenames below match the images you captu
 5. **Proxy and header hardening:** At HAProxy or load balancer, disable server tokens, enforce TLS best practices, and set security headers (X-Frame-Options, X-Content-Type-Options, HSTS).
 6. **Monitoring & logging:** Centralize logs, enable WAF rules, and create alerts for repeated 500 errors or error patterns indicating injection attempts.
 7. **Patch management:** Keep platform components, HAProxy, DB, and web framework versions current and monitor for public CVEs.
+<img width="901" height="473" alt="Screenshot 2025-11-01 194323" src="https://github.com/user-a
+<img width="808" height="388" alt="Screenshot 2025-11-01 194101" src="https://github.com/user-attachments/assets/9e639fc2-7345-45c3-91cc-6a220911fe26" />
+ttachments/assets/a8630741-64e8-426c-97b2-976c3e5d25ea" />
 
 ---
 
 ## Cleanup & reset
 
-* If any credentials, files or settings were changed during authorized testing, the lab environment was reset via the portal snapshot/reset function. Include `13_reset_confirmation.png` showing reset timestamp. If you could not reset, notify your TA immediately.
+* If any credentials, files or settings were changed during authorized testing, the lab environment was reset via the portal snapshot/reset function. Include `13_reset_confirmation.png` showing reset timestamp. If you could not reset, 
+<img width="821" height="520" alt="Screenshot 2025-11-01 191424" src="https://github.com/user-attachments/assets/9364f282-6ad1-4bc6-847f-f2708d3baf98" />
+not
+<img width="673" height="454" alt="Screenshot 2025-11-02 124739" src="https://github.com/user-attachments/assets/c83ededa-b141-474f-9755-e2fe8ca0723b" />
+ify your TA immediately.
 
 ---
 
