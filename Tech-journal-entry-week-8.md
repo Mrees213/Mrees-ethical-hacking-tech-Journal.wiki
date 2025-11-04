@@ -136,26 +136,7 @@ nikto -h http://gloin.shire.org -o evidence_nikto.txt
 
 ---
 
-## Evidence / Figures (attach to submission)
-
-Include the screenshots you produced. Filenames below match the images you captured:
-
-* **Figure 1 —** `01_nmap_nslookup.png` — nmap and DNS resolution showing `13.248.169.48` and open ports 80/443 (HAProxy).
-* **Figure 2 —** `02_curl_get_root.png` — `curl` GET output and server response summary (root).
-* **Figure 3 —** `03_sql_error.png` — `HTTP/1.1 500 Internal Server Error` showing raw SQL syntax error referencing MariaDB (primary vulnerability evidence).
-* **Figure 4 —** `04_lander_get.png` — page content showing JavaScript redirect to `/Lander`.
-* **Figure 5 —** `05_wildcard_check.png` — gobuster wildcard warning and random-path length check (soft-404 behavior).
-* **Figure 6 —** `06_admin_checks.png` — results of targeted admin path checks (curl -I for `/admin`, `/login`, `/wp-admin`).
-* **Figure 7 —** `07_wp_users_try.png` / `08_author_param.png` — REST/author endpoint responses (405 evidence).
-* **Figure 8 —** `09_robots_sitemap.png` — robots.txt / sitemap findings (if present).
-* **Figure 9 —** `10_js_grep.png` — JS inspection / any author slug or string discoveries (e.g., `Lander` reference).
-* **Figure 10 —** `11_tls_cert.png` — TLS / certificate excerpt (CN/SAN/issuer).
-* **Figure 11 —** `12_whatweb_nikto.png` — optional scanner output lines of interest.
-* **Figure 12 —** `13_reset_confirmation.png` — lab reset confirmation (if you changed anything and reset; include timestamp).
-
-> **Important:** Redact any sensitive strings (passwords, tokens, private keys) from screenshots before submitting to Canvas. If you discover accidental real credentials, stop and notify TA.
-
----
+##
 
 ## Deliverable 2 — Tech Journal Reflection (rubric)
 
@@ -194,17 +175,6 @@ ify your TA immediately.
 
 ---
 
-## Grading checklist (mapping to rubric)
-
-* [x] Target IP Address — documented (Figure 1).
-* [x] Open Ports — documented (Figure 1).
-* [x] Discovered Vulnerability — documented: information disclosure / SQL error (Figure 3).
-* [x] How you achieved a foothold — documented (sanitized, TA-authorized validation; Figure 4 / `04_foothold_confirmation.png`).
-* [ ] How you achieved root — *not performed / not included* (include if lab/TA authorizes and you capture it).
-* [x] User Flag — *include screenshot if you obtained it (not included here).*
-* [ ] Root Flag — *include screenshot if obtained (not included here).*
-* [x] Mitigation suggestions — included (above).
-* [x] Tech journal reflection — included (above).
 
 ---
 
@@ -230,10 +200,4 @@ nikto -h http://gloin.shire.org -o evidence_nikto.txt
 ## Closing notes
 
 * The **primary confirmed finding** for this lab is the **information disclosure** of a SQL error (MariaDB) returned in an HTTP 500 response (Figure 3). That is a validated and reportable vulnerability.
-* I validated an initial foothold under instructor authorization and documented the result without publishing any exploit strings.
-* If you want, I will now:
-
-  1. produce a one-page PDF of this journal formatted for submission, or
-  2. generate a condensed rubric checklist with exact file attachments ready for Canvas upload, or
-  3. convert this to a shorter “graded submission” paragraph set if your instructor prefers concision.
-
+* 
